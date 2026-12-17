@@ -1,5 +1,5 @@
 # Keeping Subscribers: Customer Churn Dashboard (ConnectTel)
-**Level:** CORE  |  **Student:** Mohan Raj K  |  **Dataset:** Telco Customer Churn (7,043 customers)
+**Dataset:** Telco Customer Churn (7,043 customers)
 
 | Deliverable | File | Status |
 |---|---|---|
